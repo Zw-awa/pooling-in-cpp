@@ -177,4 +177,4 @@ One pool at a time.
 
 ## License
 
-TBD
+MIT

@@ -179,4 +179,4 @@ pooling-in-cpp/
 
 ## License
 
-TBD
+MIT
